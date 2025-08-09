@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>منوی کافه - کافه ارشیا</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Tahoma", sans-serif;
+      background: linear-gradient(
+        60deg,
+        #7a0b0b,
+        #f0e6e6,
+        #5c1010,
+        #f9f4f4,
+        #8f1717
+      );
+      background-size: 400% 400%;
+      animation: backgroundAnim 15s ease infinite;
+      color: black;
+      direction: rtl;
+      padding: 20px;
+    }
+    @keyframes backgroundAnim {
+      0%{background-position:0% 50%}
+      50%{background-position:100% 50%}
+      100%{background-position:0% 50%}
+    }
+
+    header {
+      background: linear-gradient(45deg, #7a0b0b, #f0e6e6);
+      padding: 10px 20px;
+      color: white;
+      font-family: 'Segoe Script', cursive;
+      font-size: 24px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+    }
+
+    .menu-list {
+      max-width: 500px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(122,11,11,0.4);
+      padding: 20px;
+    }
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid black;
+      font-size: 18px;
+      font-weight: 600;
+    }
+    .menu-item:last-child {
+      border-bottom: none;
+    }
+
+    .item-name {
+      text-align: right;
+      flex: 1;
+      padding-right: 10px;
+    }
+
+    .item-price {
+      width: 80px;
+      text-align: left;
+      color: black;
+      font-weight: 700;
+    }
+
+    .back-btn {
+      display: block;
+      max-width: 120px;
+      margin: 25px auto 0;
+      padding: 10px 15px;
+      background-color: #7a0b0b;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+    }
+    .back-btn:hover {
+      background-color: #a31a1a;
+    }
+  </style>
+</head>
+<body>
+  <header>منوی کافه</header>
+
+  <div class="menu-list">
+    <div class="menu-item">
+      <div class="item-name">کاپوچینو</div>
+      <div class="item-price">25000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">لاته</div>
+      <div class="item-price">27000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">اسپرسو</div>
+      <div class="item-price">20000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">موکا</div>
+      <div class="item-price">28000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">چای سبز</div>
+      <div class="item-price">15000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">چای سیاه</div>
+      <div class="item-price">12000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">شیر کاکائو</div>
+      <div class="item-price">22000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">آب میوه طبیعی</div>
+      <div class="item-price">18000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">هات چاکلت</div>
+      <div class="item-price">26000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">شیر قهوه</div>
+      <div class="item-price">23000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">چای ماسالا</div>
+      <div class="item-price">21000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">قهوه ترک</div>
+      <div class="item-price">24000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">شیک شکلات</div>
+      <div class="item-price">27000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">شیک وانیل</div>
+      <div class="item-price">27000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">نوشیدنی انرژی‌زا</div>
+      <div class="item-price">30000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">نوشیدنی سرد قهوه</div>
+      <div class="item-price">28000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">آیس تی</div>
+      <div class="item-price">22000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">آب معدنی</div>
+      <div class="item-price">8000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">موهیتو</div>
+      <div class="item-price">29000T</div>
+    </div>
+    <div class="menu-item">
+      <div class="item-name">آیس کافی</div>
+      <div class="item-price">27000T</div>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn">بازگشت به صفحه اصلی</a>
+</body>
+</html>
