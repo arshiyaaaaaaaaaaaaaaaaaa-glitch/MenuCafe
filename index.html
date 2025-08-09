@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>کافه ارشیا - منوی آنلاین</title>
+  <style>
+    /* رنگ و فونت کلی صفحه */
+    body {
+      margin: 0;
+      font-family: "Tahoma", sans-serif;
+      background: linear-gradient(
+        135deg,
+        #7a0b0b,
+        #f0e6e6,
+        #5c1010,
+        #f9f4f4,
+        #8f1717
+      );
+      background-size: 400% 400%;
+      animation: backgroundAnim 15s ease infinite;
+      color: black;
+      direction: rtl;
+    }
+    @keyframes backgroundAnim {
+      0%{background-position:0% 50%}
+      50%{background-position:100% 50%}
+      100%{background-position:0% 50%}
+    }
+
+    /* نوار بالا */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(45deg, #7a0b0b, #f0e6e6);
+      padding: 10px 20px;
+      color: white;
+      position: relative;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      font-family: 'Segoe Script', cursive;
+      font-size: 28px;
+      margin: 0;
+    }
+
+    /* آیکون تلفن */
+    .phone-icon {
+      font-size: 24px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    /* پنل کشویی اطلاعات */
+    #sidePanel {
+      position: fixed;
+      top: 0;
+      left: -280px;
+      width: 280px;
+      height: 100%;
+      background: linear-gradient(135deg, #7a0b0b, #f0e6e6);
+      color: white;
+      padding: 20px;
+      box-sizing: border-box;
+      box-shadow: 2px 0 8px rgba(0,0,0,0.4);
+      transition: left 0.3s ease;
+      font-size: 16px;
+      z-index: 9999;
+    }
+    #sidePanel.active {
+      left: 0;
+    }
+    #sidePanel h2 {
+      margin-top: 0;
+      margin-bottom: 15px;
+      font-family: 'Segoe Script', cursive;
+      font-size: 24px;
+      border-bottom: 1px solid white;
+      padding-bottom: 8px;
+    }
+    #sidePanel p {
+      margin: 8px 0;
+    }
+
+    /* دکمه های منو */
+    .menu-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 80px;
+      gap: 30px;
+    }
+    .menu-buttons button {
+      width: 180px;
+      padding: 15px;
+      background-color: #7a0b0b;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 20px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .menu-buttons button:hover {
+      background-color: #a31a1a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="phone-icon" id="phoneBtn" title="تماس با کافه ☎️">&#128222;</div>
+    <h1>cafe</h1>
+  </header>
+
+  <div class="menu-buttons">
+    <button onclick="window.open('breakfast.html', '_blank')">منوی صبحانه</button>
+    <button onclick="window.open('cafe.html', '_blank')">منوی کافه</button>
+  </div>
+
+  <!-- پنل کشویی تلفن -->
+  <div id="sidePanel">
+    <h2>اطلاعات کافه</h2>
+    <p><strong>تلفن:</strong> ۰۲۱-۱۲۳۴۵۶۷۸</p>
+    <p><strong>آدرس:</strong> تهران، خیابان ولیعصر، پلاک ۵۰</p>
+    <p><strong>اینستاگرام:</strong> @cafe_arshia</p>
+  </div>
+
+  <script>
+    const phoneBtn = document.getElementById('phoneBtn');
+    const sidePanel = document.getElementById('sidePanel');
+
+    phoneBtn.addEventListener('click', () => {
+      sidePanel.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
